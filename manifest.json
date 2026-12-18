@@ -1,0 +1,8 @@
+{
+  "name": "食在健康APP",
+  "short_name": "食在健康",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007aff"
+}
